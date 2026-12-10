@@ -32,4 +32,4 @@ Whether you are building high-frequency trading bots, real-time analytics dashbo
 Get the latest binary or package for your system from the releases page. 
 
 👉 **[Download from Releases](../../releases)**
-                                                                
+                                                                 
